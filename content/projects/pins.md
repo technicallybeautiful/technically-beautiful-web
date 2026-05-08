@@ -7,9 +7,10 @@ aliases = ["/pins"]
 ![Gatineau Shelter Pins](/images/pins.jpg)
 I grew up skiing in the Gatineaus and have always loved the day shelters. I'm hoping these pins will add some extra charm to them — and maybe encourage people to visit shelters they’ve never made it out to before. They’re meant to be simple, collectable, and just a little whimsical.
 ## Status
-As of Jan 25, pins have been dropped off at all shelters.
-Reports are that all pins have been taken at Keogan, Shilly Shally, Huron, Western, Lusk, Healey and Herridge.
-I don't have any refills and am in the process of going back to collect the empty containers. 
+All the pins are now gone! Please check back next year.
+
+## Outcome
+People found the pins quickly and those in the more popular shelters were gone within a day. I may order higher quantities next year. Thank you to everyone who reached out to let me know they were enjoying them.
 
 ## Reaching out
 Feel free to email me at: info@technicallybeautiful.ca to let me know:
