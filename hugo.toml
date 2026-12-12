@@ -1,5 +1,5 @@
 baseURL = 'https://technicallybeautiful.ca/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Technically Beautiful Ottawa'
 theme = 'PaperMod'
 
