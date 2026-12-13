@@ -1,6 +1,6 @@
 +++
 date = '2026-12-10T22:36:54-04:00'
-draft = true
+draft = false
 title = 'Outdoor Art 1'
 +++
 ## The project
